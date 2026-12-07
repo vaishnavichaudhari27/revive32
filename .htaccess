@@ -1,0 +1,27 @@
+
+RewriteEngine On
+RewriteBase /
+
+# Existing files and folders direct serve kara
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Clean URLs mapping
+RewriteRule ^root-canal-treatment-baner/?$ root-canal-treatment.php [L]
+RewriteRule ^dental-bridges-baner/?$ dental-bridges.php [L]
+RewriteRule ^dental-crowns-baner/?$ dental-crowns.php [L]
+RewriteRule ^dental-fillings-baner/?$ dental-fillings.php [L]
+RewriteRule ^dental-implants-baner/?$ dental-implants.php [L]
+RewriteRule ^dental-veneers-baner/?$ dental-veneers-and-laminates.php [L]
+RewriteRule ^invisible-braces-baner/?$ invisible-braces.php [L]
+RewriteRule ^orthodontist-baner/?$ orthodontics.php [L]
+RewriteRule ^pediatric-dentist-baner/?$ pediatric-dentistry.php [L]
+RewriteRule ^teeth-cleaning-baner/?$ teeth-cleaning.php [L]
+RewriteRule ^teeth-whitening-baner/?$ teeth-whitening.php [L]
+RewriteRule ^tooth-extraction-baner/?$ tooth-extraction.php [L]
+RewriteRule ^wisdom-tooth-removal-baner/?$ wisdom-tooth-removal.php [L]
+
+# Standard Routing
+DirectoryIndex index.php
+RewriteRule ^ index.php [L]
